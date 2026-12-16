@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-ecru: #EFEAE0;
+    --bg-linen: #E6DFD2;
+    --ink-espresso: #1A1613;
+    --ink-muted: #72675D;
+    --accent-cacao: #966D31;
+    --border-hairline: rgba(26, 22, 19, 0.11);
+  }
+
+  html {
+    background-color: var(--bg-ecru);
+    color: var(--ink-espresso);
+    font-family: 'Switzer', 'Jost', -apple-system, BlinkMacSystemFont, sans-serif;
+    scroll-behavior: auto;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: var(--bg-ecru);
+    color: var(--ink-espresso);
+  }
+}
+
+.font-display {
+  font-family: 'Clash Grotesk', 'Jost', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.font-condensed {
+  font-family: 'Big Shoulders Display', 'Clash Grotesk', sans-serif;
+}
+
+.font-body {
+  font-family: 'Switzer', 'Jost', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.font-serif-italic {
+  font-family: 'Instrument Serif', Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+}
+
+.font-mono-hud {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #EFEAE0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(26, 22, 19, 0.2);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #966D31;
+}
+
+/* Smooth cursor hide only on devices with fine pointer when custom cursor is active */
+@media (hover: hover) and (pointer: fine) {
+  .has-custom-cursor {
+    cursor: none;
+  }
+  .has-custom-cursor a,
+  .has-custom-cursor button,
+  .has-custom-cursor [role="button"] {
+    cursor: none;
+  }
+  .has-custom-cursor [data-cursor="native"],
+  .has-custom-cursor [data-cursor="native"] * {
+    cursor: auto;
+  }
+  .has-custom-cursor [data-cursor="native"] a,
+  .has-custom-cursor [data-cursor="native"] button,
+  .has-custom-cursor [data-cursor="native"] [role="button"] {
+    cursor: pointer;
+  }
+}
+
+/* Luxury minimalist styling for MapLibre mobile two-finger navigation hint */
+.maplibregl-cooperative-gesture-screen {
+  background: transparent !important;
+  align-items: flex-start !important;
+  padding-top: 1.15rem !important;
+}
+
+.maplibregl-cooperative-gesture-screen .maplibregl-mobile-message {
+  font-family: 'Clash Grotesk', 'Jost', sans-serif !important;
+  font-size: 10px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.2em !important;
+  text-transform: uppercase !important;
+  color: #E5B974 !important;
+  background: rgba(10, 9, 8, 0.92) !important;
+  border: 1px solid rgba(229, 185, 116, 0.45) !important;
+  border-radius: 9999px !important;
+  padding: 0.45rem 1rem !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55) !important;
+}

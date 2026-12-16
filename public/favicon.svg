@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <radialGradient id="velvet" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#2E1F17" />
+      <stop offset="100%" stop-color="#19100C" />
+    </radialGradient>
+  </defs>
+  <!-- Velvety dark chocolate rounded badge -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#velvet)" />
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="13.25" stroke="#E5B974" stroke-opacity="0.32" stroke-width="1.5" />
+
+  <!-- Classic Michelin pastry chef's toque crown -->
+  <path
+    d="M19.5 40V34.6C14.7 33.7 11.5 29.7 11.5 24.8C11.5 19.6 15.7 15.4 21 15.4C22 15.4 22.9 15.6 23.8 15.9C25.6 12.6 28.6 10.5 32 10.5C35.4 10.5 38.4 12.6 40.2 15.9C41.1 15.6 42 15.4 43 15.4C48.3 15.4 52.5 19.6 52.5 24.8C52.5 29.7 49.3 33.7 44.5 34.6V40H19.5Z"
+    fill="#F4ECE0"
+  />
+
+  <!-- Subtle toque pleats -->
+  <path
+    d="M26 25.5V36.5M32 23V36.5M38 25.5V36.5"
+    stroke="#1D130E"
+    stroke-opacity="0.2"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+
+  <!-- Signature champagne-gold ribbon band -->
+  <rect x="19.5" y="40" width="25" height="4.2" fill="#E5B974" />
+
+  <!-- Lower toque brim -->
+  <path
+    d="M19.5 44.2H44.5V49.6C44.5 51.2 43.2 52.5 41.6 52.5H22.4C20.8 52.5 19.5 51.2 19.5 49.6V44.2Z"
+    fill="#F4ECE0"
+  />
+</svg>
