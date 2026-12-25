@@ -8,8 +8,21 @@ import { Hero } from './components/Hero';
 import { AboutSection } from './components/AboutSection';
 import { ArchiveShowcase } from './components/ArchiveShowcase';
 
+function detectInitialLang(): Lang {
+  if (typeof navigator === 'undefined') return 'en';
+  const langs = navigator.languages?.length ? navigator.languages : [navigator.language];
+  for (const raw of langs) {
+    const code = raw?.toLowerCase() ?? '';
+    if (code.startsWith('ca')) return 'cat';
+    if (code.startsWith('es')) return 'es';
+    if (code.startsWith('fr')) return 'fr';
+    if (code.startsWith('en')) return 'en';
+  }
+  return 'en';
+}
+
 export function App() {
-  const [lang, setLang] = useState<Lang>('en');
+  const [lang, setLang] = useState<Lang>(() => detectInitialLang());
   const content = CONTENT[lang];
 
   useEffect(() => {
@@ -60,8 +73,8 @@ export function App() {
 
       <main>
         <Hero t={content.hero} />
-        <AboutSection t={content.about} />
-        <ArchiveShowcase t={content.archive} />
+        <AboutSection lang={lang} t={content.about} />
+        <ArchiveShowcase lang={lang} t={content.archive} />
       </main>
     </div>
   );

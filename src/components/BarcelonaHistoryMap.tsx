@@ -4,12 +4,20 @@ import type { StyleSpecification } from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import { AnimatePresence, motion } from 'framer-motion';
 import { ArrowLeft, ChevronLeft, ChevronRight, Compass, Minus, Plus } from 'lucide-react';
-import { TranslationContent } from '../data/content';
+import { Lang, TranslationContent } from '../data/content';
 
 // Self-contained MapLibre GL v6 worker served from /public (works identically in Vite dev & Vercel prod)
 maplibregl.setWorkerUrl('/maplibre-gl-worker.mjs');
 
+const MAP_GESTURE_TEXT: Record<Lang, string> = {
+  en: 'Use two fingers to move the map',
+  cat: 'Fes servir dos dits per moure el mapa',
+  es: 'Usa dos dedos para mover el mapa',
+  fr: 'Utilisez deux doigts pour déplacer la carte',
+};
+
 interface BarcelonaHistoryMapProps {
+  lang: Lang;
   eyebrow: string;
   items: TranslationContent['about']['history'];
 }
@@ -29,6 +37,18 @@ interface HotelGeoMeta {
 
 // Verified exact real-world Barcelona GPS coordinates + calibrated bearings + heroic scale covering the real block
 const HOTEL_GEO: Record<string, HotelGeoMeta> = {
+  'el-palace': {
+    coords: [2.17265, 41.39175], // Exact real OSM corner of Gran Via 668 & Roger de Llúria
+    focusBearing: -38, // Aligns Gran Via / Roger de Llúria chamfered Eixample corner cleanly with facade
+    focusPitch: 56,
+    focusZoom: 17.4,
+    cutoutImage: '/images/map-hotels/el-palace.png',
+    desktopWidthPx: 276,
+    mobileWidthPx: 196,
+    anchorYPercent: 78,
+    offsetXPx: 0,
+    offsetYPx: 10,
+  },
   'grand-hyatt': {
     coords: [2.12316, 41.386091],
     focusBearing: 28, // Aligns the real long tower slab parallel to grand-hyatt.png's main facade!
@@ -102,10 +122,10 @@ const OVERVIEW_DESKTOP = {
 };
 
 const OVERVIEW_MOBILE = {
-  center: [2.161, 41.3875] as [number, number],
-  zoom: 12.55,
-  pitch: 40,
-  bearing: -30,
+  center: [2.1595, 41.3865] as [number, number],
+  zoom: 11.75,
+  pitch: 36,
+  bearing: -24,
 };
 
 // Iconic pedestrian promenade highlight (La Rambla: Pl. Catalunya -> Colom)
@@ -357,7 +377,7 @@ function createPureMonochromeStyle(): StyleSpecification {
   };
 }
 
-export function BarcelonaHistoryMap({ eyebrow, items }: BarcelonaHistoryMapProps) {
+export function BarcelonaHistoryMap({ lang, eyebrow, items }: BarcelonaHistoryMapProps) {
   const [selectedIdx, setSelectedIdx] = useState<number | null>(null);
   const [hoveredIdx, setHoveredIdx] = useState<number | null>(null);
   const [isMobile, setIsMobile] = useState(false);
@@ -405,7 +425,7 @@ export function BarcelonaHistoryMap({ eyebrow, items }: BarcelonaHistoryMapProps
 
   const hotelData = useMemo(
     () =>
-      items.map((item) => {
+      [...items].reverse().map((item) => {
         const meta = HOTEL_GEO[item.id] ?? {
           coords: [2.1669, 41.3914] as [number, number],
           focusBearing: 0,
@@ -459,7 +479,13 @@ export function BarcelonaHistoryMap({ eyebrow, items }: BarcelonaHistoryMapProps
         el.style.pointerEvents = 'none';
         return;
       }
-      el.style.transform = `translate3d(${pt.x.toFixed(1)}px, ${(pt.y - 10).toFixed(1)}px, 0) translate(-50%, -100%)`;
+      const anchorTranslateX =
+        h.id === 'mandarin-oriental'
+          ? 'calc(-100% + 12.5px)'
+          : h.id === 'el-palace'
+            ? '-12.5px'
+            : '-50%';
+      el.style.transform = `translate3d(${pt.x.toFixed(1)}px, ${(pt.y - 10).toFixed(1)}px, 0) translate(${anchorTranslateX}, -100%)`;
       el.style.opacity = '1';
       el.style.pointerEvents = 'auto';
     });
@@ -544,7 +570,7 @@ export function BarcelonaHistoryMap({ eyebrow, items }: BarcelonaHistoryMapProps
       zoom: initial.zoom,
       pitch: initial.pitch,
       bearing: initial.bearing,
-      minZoom: 11.5,
+      minZoom: 11.0,
       maxZoom: 18.2,
       maxPitch: mobileMode ? 62 : 70,
       pixelRatio: mobileMode
@@ -555,6 +581,9 @@ export function BarcelonaHistoryMap({ eyebrow, items }: BarcelonaHistoryMapProps
       refreshExpiredTiles: false,
       scrollZoom: false,
       cooperativeGestures: mobileMode, // Mobile: 1 finger scrolls the page smoothly; 2 fingers pan/zoom/rotate the 3D map like Google Maps!
+      locale: {
+        'CooperativeGesturesHandler.MobileHelpText': MAP_GESTURE_TEXT[lang],
+      },
       dragPan: true,
       dragRotate: true,
       touchZoomRotate: true,
@@ -598,13 +627,17 @@ export function BarcelonaHistoryMap({ eyebrow, items }: BarcelonaHistoryMapProps
     if (selectedIdx !== null && hotelData[selectedIdx]) {
       const h = hotelData[selectedIdx];
       const mobile = isMobileRef.current;
+      if (mobile) {
+        map.resize();
+        window.setTimeout(() => map.resize(), 320);
+      }
       map.flyTo({
         center: h.coords,
-        zoom: mobile ? h.focusZoom - 0.5 : h.focusZoom,
+        zoom: mobile ? h.focusZoom - 0.55 : h.focusZoom,
         pitch: mobile ? h.focusPitch - 2 : h.focusPitch,
         bearing: h.focusBearing,
         padding: mobile
-          ? { top: 80, bottom: 265, left: 0, right: 0 }
+          ? { top: 85, bottom: 12, left: 0, right: 0 }
           : { top: 100, bottom: 20, left: 30, right: 460 },
         duration: mobile ? 1050 : 1650,
         curve: mobile ? 1.15 : 1.32,
@@ -612,6 +645,10 @@ export function BarcelonaHistoryMap({ eyebrow, items }: BarcelonaHistoryMapProps
       });
     } else {
       const mobile = isMobileRef.current;
+      if (mobile) {
+        map.resize();
+        window.setTimeout(() => map.resize(), 320);
+      }
       const target = mobile ? OVERVIEW_MOBILE : OVERVIEW_DESKTOP;
       map.flyTo({
         center: target.center,
@@ -649,21 +686,34 @@ export function BarcelonaHistoryMap({ eyebrow, items }: BarcelonaHistoryMapProps
 
   const activeHotel = selectedIdx !== null ? hotelData[selectedIdx] : null;
 
+  // Keep MapLibre's mobile two-finger hint translated live when user switches language
+  useEffect(() => {
+    const text = MAP_GESTURE_TEXT[lang];
+    const map = mapRef.current as (maplibregl.Map & { _locale?: Record<string, string> }) | null;
+    if (map?._locale) {
+      map._locale['CooperativeGesturesHandler.MobileHelpText'] = text;
+    }
+    const hintEl = mapContainerRef.current?.querySelector('.maplibregl-cooperative-gesture-screen > p');
+    if (hintEl) {
+      hintEl.textContent = text;
+    }
+  }, [lang, mapReady]);
+
   return (
     <div
       id="history"
       ref={sectionRef}
       data-cursor="native"
-      className="relative overflow-hidden border-t border-[#1A1613]/15 bg-[#050505] text-[#F5EFE6]"
+      className="relative flex min-h-[100lvh] flex-col justify-between overflow-hidden border-t border-[#1A1613]/15 bg-[#050505] text-[#F5EFE6] md:h-screen md:min-h-[680px] md:max-h-[1000px]"
     >
       {/* Top Bar: Left-aligned HISTORY (aligned with ABOUT ME & WHAT I DID) + Status / Back Button */}
-      <div className="relative z-30 mx-auto flex max-w-[1260px] flex-wrap items-center justify-between gap-4 px-6 pt-14 md:px-16 md:pr-28 md:pt-20 lg:pr-36">
+      <div className="relative z-30 mx-auto flex w-full max-w-[1260px] shrink-0 flex-wrap items-center justify-between gap-4 px-6 pt-10 md:px-16 md:pr-28 md:pt-8 lg:pr-36 lg:pt-10">
         <div className="flex flex-col gap-1">
           <p className="font-display text-[11px] font-semibold tracking-[0.32em] uppercase text-[#E5B974]/95">
             {eyebrow}
           </p>
           <p className="font-display text-[10px] font-medium tracking-[0.26em] uppercase text-white/45">
-            BARCELONA · 2011 — NOW
+            BARCELONA · 2011 — 2027
           </p>
         </div>
 
@@ -700,7 +750,11 @@ export function BarcelonaHistoryMap({ eyebrow, items }: BarcelonaHistoryMapProps
       {/* ================================================================
           PURE MONOCHROME BARCELONA + REAL GOOGLE EARTH 3D HOTEL SUPERIMPOSITION
          ================================================================ */}
-      <div className="relative mx-auto mt-4 h-[560px] w-full max-w-[1440px] sm:h-[600px] md:h-[670px] lg:h-[720px]">
+      <div
+        className={`relative mx-auto mt-2 w-full max-w-[1440px] transition-[height] duration-300 sm:h-[580px] md:mt-2 md:h-[calc(100vh-215px)] md:min-h-[420px] md:max-h-[680px] ${
+          activeHotel ? 'h-[42svh] min-h-[300px]' : 'h-[54svh] min-h-[390px]'
+        }`}
+      >
         {/* Soft obsidian edge vignettes */}
         <div
           aria-hidden="true"
@@ -776,6 +830,18 @@ export function BarcelonaHistoryMap({ eyebrow, items }: BarcelonaHistoryMapProps
           {hotelData.map((h, idx) => {
             const isHovered = hoveredIdx === idx;
             const shortName = h.place.replace(' Barcelona', '').toUpperCase();
+            const stemAlign =
+              h.id === 'mandarin-oriental'
+                ? 'items-end'
+                : h.id === 'el-palace'
+                  ? 'items-start'
+                  : 'items-center';
+            const stemMargin =
+              h.id === 'mandarin-oriental'
+                ? 'mr-[12px]'
+                : h.id === 'el-palace'
+                  ? 'ml-[12px]'
+                  : '';
             return (
               <button
                 key={`hot-lbl-${h.id}`}
@@ -787,7 +853,7 @@ export function BarcelonaHistoryMap({ eyebrow, items }: BarcelonaHistoryMapProps
                 onMouseEnter={() => !isMobile && setHoveredIdx(idx)}
                 onMouseLeave={() => !isMobile && setHoveredIdx(null)}
                 style={{ opacity: 0 }}
-                className="group absolute top-0 left-0 flex cursor-pointer flex-col items-center whitespace-nowrap transition-opacity duration-300 will-change-transform focus:outline-none"
+                className={`group absolute top-0 left-0 flex cursor-pointer flex-col ${stemAlign} whitespace-nowrap transition-opacity duration-300 will-change-transform focus:outline-none`}
               >
                 <span
                   className={`inline-flex items-center gap-2 rounded-full border px-2.5 py-1 transition-all duration-300 md:px-3 md:backdrop-blur-md ${
@@ -801,7 +867,7 @@ export function BarcelonaHistoryMap({ eyebrow, items }: BarcelonaHistoryMapProps
                     {shortName}
                   </span>
                 </span>
-                <span className="h-3.5 w-px bg-gradient-to-b from-[#E5B974]/85 to-transparent" />
+                <span className={`h-3.5 w-px bg-gradient-to-b from-[#E5B974]/85 to-transparent ${stemMargin}`} />
               </button>
             );
           })}
@@ -841,19 +907,19 @@ export function BarcelonaHistoryMap({ eyebrow, items }: BarcelonaHistoryMapProps
         </div>
 
         {/* ================================================================
-            SLEEK EDITORIAL HOTEL CARD (Beside the photorealistic 3D Google Earth building!)
+            SLEEK EDITORIAL HOTEL CARD (Desktop: beside 3D building; Mobile: cleanly below map so building is 100% unobstructed!)
            ================================================================ */}
         <AnimatePresence mode="wait">
           {activeHotel && selectedIdx !== null && (
             <motion.div
-              key={activeHotel.id}
-              initial={{ opacity: 0, x: isMobile ? 0 : 28, y: isMobile ? 20 : 0 }}
-              animate={{ opacity: 1, x: 0, y: 0 }}
-              exit={{ opacity: 0, x: isMobile ? 0 : 20, y: isMobile ? 14 : 0 }}
+              key={`desktop-${activeHotel.id}`}
+              initial={{ opacity: 0, x: 28 }}
+              animate={{ opacity: 1, x: 0 }}
+              exit={{ opacity: 0, x: 20 }}
               transition={{ duration: 0.42, ease: [0.22, 1, 0.36, 1] }}
-              className="pointer-events-auto absolute inset-x-4 bottom-3 z-30 md:inset-x-auto md:top-1/2 md:right-20 md:bottom-auto md:w-[405px] md:-translate-y-1/2 lg:right-28 lg:w-[430px]"
+              className="pointer-events-auto absolute top-1/2 right-20 z-30 hidden w-[405px] -translate-y-1/2 md:block lg:right-28 lg:w-[430px]"
             >
-              <div className="overflow-hidden border border-[#E5B974]/35 bg-[#0A0908]/94 p-5 shadow-[0_24px_64px_rgba(0,0,0,0.65)] md:bg-[#0A0908]/88 md:p-8 md:backdrop-blur-xl">
+              <div className="overflow-hidden border border-[#E5B974]/35 bg-[#0A0908]/88 p-8 shadow-[0_24px_64px_rgba(0,0,0,0.65)] backdrop-blur-xl">
                 <div className="flex flex-col">
                   {/* Monumental Years + GPS */}
                   <div className="flex items-baseline justify-between gap-3">
@@ -878,7 +944,7 @@ export function BarcelonaHistoryMap({ eyebrow, items }: BarcelonaHistoryMapProps
                   </div>
 
                   {/* Authentic LinkedIn Description */}
-                  <p className="mt-3.5 border-t border-white/12 pt-3.5 text-[12.5px] leading-relaxed text-[#F1E6D4]/88 md:text-[14px]">
+                  <p className="mt-3.5 border-t border-white/12 pt-3.5 text-[14px] leading-relaxed text-[#F1E6D4]/88">
                     {activeHotel.summary}
                   </p>
 
@@ -900,9 +966,9 @@ export function BarcelonaHistoryMap({ eyebrow, items }: BarcelonaHistoryMapProps
                           setSelectedIdx((selectedIdx - 1 + hotelData.length) % hotelData.length)
                         }
                         aria-label="Previous house"
-                        className="flex h-7 w-7 cursor-pointer items-center justify-center rounded-full border border-white/18 text-white/75 transition-colors hover:border-[#E5B974] hover:text-[#E5B974] md:h-8 md:w-8"
+                        className="flex h-8 w-8 cursor-pointer items-center justify-center rounded-full border border-white/18 text-white/75 transition-colors hover:border-[#E5B974] hover:text-[#E5B974]"
                       >
-                        <ChevronLeft className="h-3.5 w-3.5 md:h-4 md:w-4" />
+                        <ChevronLeft className="h-4 w-4" />
                       </button>
                       <span className="font-display text-[10px] font-semibold tracking-[0.2em] text-white/55">
                         0{selectedIdx + 1} / 0{hotelData.length}
@@ -911,9 +977,9 @@ export function BarcelonaHistoryMap({ eyebrow, items }: BarcelonaHistoryMapProps
                         type="button"
                         onClick={() => setSelectedIdx((selectedIdx + 1) % hotelData.length)}
                         aria-label="Next house"
-                        className="flex h-7 w-7 cursor-pointer items-center justify-center rounded-full border border-white/18 text-white/75 transition-colors hover:border-[#E5B974] hover:text-[#E5B974] md:h-8 md:w-8"
+                        className="flex h-8 w-8 cursor-pointer items-center justify-center rounded-full border border-white/18 text-white/75 transition-colors hover:border-[#E5B974] hover:text-[#E5B974]"
                       >
-                        <ChevronRight className="h-3.5 w-3.5 md:h-4 md:w-4" />
+                        <ChevronRight className="h-4 w-4" />
                       </button>
                     </div>
                   </div>
@@ -924,9 +990,87 @@ export function BarcelonaHistoryMap({ eyebrow, items }: BarcelonaHistoryMapProps
         </AnimatePresence>
       </div>
 
-      {/* Bottom 4-House Quick Selector Bar */}
-      <div className="relative z-20 mx-auto max-w-[1260px] px-6 pt-3 pb-14 md:px-24 md:pb-20">
-        <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-4 md:gap-3">
+      {/* Mobile Hotel Card cleanly BELOW the 3D map (zero overlap with the 3D building!) */}
+      <AnimatePresence mode="wait">
+        {activeHotel && selectedIdx !== null && (
+          <motion.div
+            key={`mobile-${activeHotel.id}`}
+            initial={{ opacity: 0, y: 14 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: 10 }}
+            transition={{ duration: 0.34, ease: [0.22, 1, 0.36, 1] }}
+            className="relative z-30 mx-auto w-full max-w-[1260px] px-4 pt-2 pb-16 md:hidden"
+          >
+            <div className="overflow-hidden border border-[#E5B974]/35 bg-[#0A0908]/95 p-4 shadow-[0_18px_48px_rgba(0,0,0,0.6)]">
+              <div className="flex items-baseline justify-between gap-2">
+                <span className="font-condensed text-[1.75rem] font-extrabold leading-none tracking-[0.06em] uppercase text-[#E5B974]">
+                  {activeHotel.period}
+                </span>
+                <span className="font-mono text-[8.5px] tracking-[0.14em] uppercase text-white/45">
+                  {activeHotel.coordsLabel}
+                </span>
+              </div>
+
+              <h3 className="mt-1.5 font-display text-[1.2rem] font-semibold leading-[1.1] tracking-[-0.02em] text-[#F5EFE6]">
+                {activeHotel.place}
+              </h3>
+
+              <div className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-0.5 font-display text-[9.5px] font-semibold tracking-[0.16em] uppercase">
+                <span className="text-[#E5B974]/90">{activeHotel.role}</span>
+                <span className="text-white/30">·</span>
+                <span className="text-white/55">{activeHotel.district}</span>
+              </div>
+
+              <p className="mt-2.5 border-t border-white/12 pt-2.5 text-[12px] leading-relaxed text-[#F1E6D4]/88">
+                {activeHotel.summary}
+              </p>
+
+              <div className="mt-3 flex items-center justify-between border-t border-white/10 pt-2.5">
+                <button
+                  type="button"
+                  onClick={() => setSelectedIdx(null)}
+                  className="inline-flex cursor-pointer items-center gap-1.5 font-display text-[9.5px] font-semibold tracking-[0.22em] uppercase text-white/60 transition-colors hover:text-[#E5B974]"
+                >
+                  <ArrowLeft className="h-3 w-3" />
+                  <span>BARCELONA</span>
+                </button>
+
+                <div className="flex items-center gap-2">
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setSelectedIdx((selectedIdx - 1 + hotelData.length) % hotelData.length)
+                    }
+                    aria-label="Previous house"
+                    className="flex h-7 w-7 cursor-pointer items-center justify-center rounded-full border border-white/18 text-white/75"
+                  >
+                    <ChevronLeft className="h-3.5 w-3.5" />
+                  </button>
+                  <span className="font-display text-[10px] font-semibold tracking-[0.2em] text-white/55">
+                    0{selectedIdx + 1} / 0{hotelData.length}
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() => setSelectedIdx((selectedIdx + 1) % hotelData.length)}
+                    aria-label="Next house"
+                    className="flex h-7 w-7 cursor-pointer items-center justify-center rounded-full border border-white/18 text-white/75"
+                  >
+                    <ChevronRight className="h-3.5 w-3.5" />
+                  </button>
+                </div>
+              </div>
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+
+      {/* Bottom 5-House Quick Selector Bar (hidden on mobile while viewing an active hotel card so both fit on one screen) */}
+      <div
+        className={`relative z-20 mx-auto w-full max-w-[1260px] shrink-0 px-4 pt-2 pb-16 md:block md:px-24 md:pt-3 md:pb-8 lg:pb-10 ${
+          activeHotel ? 'hidden' : 'block'
+        }`}
+      >
+        <div className="grid grid-cols-2 gap-2 sm:grid-cols-5 md:gap-3">
           {hotelData.map((item, idx) => {
             const isSelected = selectedIdx === idx;
             const shortName = item.place.replace(' Barcelona', '');
@@ -937,7 +1081,7 @@ export function BarcelonaHistoryMap({ eyebrow, items }: BarcelonaHistoryMapProps
                 onClick={() => setSelectedIdx((prev) => (prev === idx ? null : idx))}
                 onMouseEnter={() => !isMobile && setHoveredIdx(idx)}
                 onMouseLeave={() => !isMobile && setHoveredIdx(null)}
-                className={`group flex cursor-pointer flex-col items-start gap-1 border px-4 py-3 text-left transition-all duration-300 focus:outline-none ${
+                className={`group flex cursor-pointer flex-col items-start gap-0.5 border px-3 py-2 text-left transition-all duration-300 focus:outline-none md:gap-1 md:px-4 md:py-3 ${
                   isSelected
                     ? 'border-[#E5B974]/80 bg-[#E5B974]/12'
                     : 'border-white/12 bg-white/[0.02] hover:border-[#E5B974]/45 hover:bg-white/[0.05]'

@@ -7,10 +7,12 @@ import {
   useMotionValue,
   useTransform,
 } from 'framer-motion';
-import { ChevronUp, Maximize2, Play, X } from 'lucide-react';
-import { ARCHIVE_THEMES, TranslationContent } from '../data/content';
+import { ArrowUpRight, ChevronUp, Maximize2, Play, X } from 'lucide-react';
+import { ARCHIVE_THEMES, Lang, TranslationContent } from '../data/content';
+import { Turrons2026Showcase } from './Turrons2026Showcase';
 
 interface ArchiveShowcaseProps {
+  lang: Lang;
   t: TranslationContent['archive'];
 }
 
@@ -41,7 +43,7 @@ function splitPhotoHeadline(headline: string): [string, string | null] {
   return [first, second];
 }
 
-export function ArchiveShowcase({ t }: ArchiveShowcaseProps) {
+export function ArchiveShowcase({ lang, t }: ArchiveShowcaseProps) {
   const sectionRef = useRef<HTMLElement>(null);
   const trackRef = useRef<HTMLDivElement>(null);
   const mobileStageRef = useRef<HTMLDivElement>(null);
@@ -61,6 +63,7 @@ export function ArchiveShowcase({ t }: ArchiveShowcaseProps) {
 
   const [hoveredIdx, setHoveredIdx] = useState<number | null>(null);
   const [selectedIdx, setSelectedIdx] = useState<number | null>(null);
+  const [showTurronsSpecial, setShowTurronsSpecial] = useState(false);
   const [isDesktop, setIsDesktop] = useState(true);
 
   // Bespoke Aristide Cinema Video state (pure borderless playback)
@@ -793,8 +796,8 @@ export function ArchiveShowcase({ t }: ArchiveShowcaseProps) {
           style={isDesktop ? { height: `${Math.max(320, items.length * 40)}vh` } : undefined}
         >
           <div
-            className={`relative flex w-full flex-col justify-between overflow-hidden py-12 md:py-16 ${
-              isDesktop ? 'sticky top-0 h-screen' : 'min-h-[100svh]'
+            className={`relative flex w-full flex-col justify-between overflow-hidden pt-14 pb-12 md:py-16 ${
+              isDesktop ? 'sticky top-0 h-screen' : 'min-h-[100lvh]'
             }`}
             style={{
               backgroundColor: '#1D130E',
@@ -816,7 +819,7 @@ export function ArchiveShowcase({ t }: ArchiveShowcaseProps) {
 
             {/* Top Header: Left-Aligned "WHAT I DO" (exact same X-axis as "ABOUT ME") + Centered Tick-Mark Ruler */}
             <div className="relative z-10 flex w-full flex-col">
-              <div className="mx-auto mb-5 w-full max-w-[1260px] px-6 md:mb-6 md:px-16">
+              <div className="mx-auto mb-14 w-full max-w-[1260px] px-6 md:mb-6 md:px-16">
                 <p className="font-display text-[11px] font-semibold tracking-[0.32em] uppercase text-[#E5B974]/90">
                   {t.sectionTitle}
                 </p>
@@ -1483,6 +1486,58 @@ export function ArchiveShowcase({ t }: ArchiveShowcaseProps) {
                     {activeItem.description}
                   </p>
 
+                  {activeItem.id === 'turrons-2026-ob2' && (
+                    <button
+                      type="button"
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        if (videoRef.current && !videoRef.current.paused) {
+                          videoRef.current.pause();
+                        }
+                        setShowTurronsSpecial(true);
+                      }}
+                      onTouchStart={(e) => e.stopPropagation()}
+                      style={{
+                        borderColor: `${activeTheme.accent}99`,
+                        color: activeTheme.accent,
+                      }}
+                      className="inline-flex cursor-pointer items-center gap-2 rounded-full border bg-[#1B110C]/80 px-4 py-1.5 font-display text-[9.5px] font-semibold tracking-[0.22em] uppercase backdrop-blur-md transition-all duration-300 hover:scale-[1.03] hover:bg-[#D4975A]/18"
+                    >
+                      <span>
+                        {lang === 'cat'
+                          ? 'DESCOBRIR LA COL·LECCIÓ 2026'
+                          : lang === 'es'
+                            ? 'DESCUBRIR LA COLECCIÓN 2026'
+                            : lang === 'fr'
+                              ? 'DÉCOUVRIR LA COLLECTION 2026'
+                              : 'EXPLORE 2026 COLLECTION'}
+                      </span>
+                      <ArrowUpRight className="h-3 w-3" />
+                    </button>
+                  )}
+
+                  {activeItem.externalUrl && (
+                    <a
+                      href={activeItem.externalUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onClick={(e) => e.stopPropagation()}
+                      onTouchStart={(e) => e.stopPropagation()}
+                      style={{
+                        borderColor: `${activeTheme.accent}88`,
+                        color: activeTheme.accent,
+                      }}
+                      className={`inline-flex cursor-pointer items-center gap-1.5 rounded-full border px-4 py-1.5 font-display text-[9.5px] font-semibold tracking-[0.2em] uppercase transition-all duration-300 hover:scale-[1.03] ${
+                        activeTheme.isLight
+                          ? 'bg-white/60 hover:bg-white/90'
+                          : 'bg-[#120B0D]/55 hover:bg-[#120B0D]/80'
+                      }`}
+                    >
+                      <span>{activeItem.externalLabel ?? 'READ ARTICLE'}</span>
+                      <ArrowUpRight className="h-3 w-3" />
+                    </a>
+                  )}
+
                   <div
                     style={{ color: activeTheme.accent }}
                     className="inline-flex items-center gap-1.5 font-display text-[10px] font-semibold tracking-[0.26em] uppercase opacity-75 transition-colors duration-500"
@@ -1528,6 +1583,11 @@ export function ArchiveShowcase({ t }: ArchiveShowcaseProps) {
             </motion.div>
           )}
         </AnimatePresence>
+        <Turrons2026Showcase
+          open={showTurronsSpecial}
+          lang={lang}
+          onClose={() => setShowTurronsSpecial(false)}
+        />
       </section>
     </LayoutGroup>
   );

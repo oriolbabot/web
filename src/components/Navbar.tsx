@@ -39,7 +39,9 @@ export function Navbar({ lang, setLang, t }: NavbarProps) {
   }, []);
 
   const navLinks = [
+    { href: '#top', label: t.home },
     { href: '#about', label: t.about },
+    { href: '#history', label: t.history },
     { href: '#work', label: t.work },
   ];
 
@@ -52,7 +54,7 @@ export function Navbar({ lang, setLang, t }: NavbarProps) {
         className="absolute top-6 left-6 z-50 transition-opacity duration-300 hover:opacity-70 md:top-9 md:left-10"
       >
         <img
-          src="/images/logo.png"
+          src="/images/logo.svg"
           alt="Oriol Babot — Chocolatier & Pastry Chef"
           className="h-11 w-auto md:h-14"
         />

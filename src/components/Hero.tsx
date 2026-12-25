@@ -30,6 +30,7 @@ export function Hero({ t }: HeroProps) {
     vid.defaultMuted = true;
     vid.muted = true;
     vid.volume = 0;
+    vid.playbackRate = 0.68;
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (reduced) {
       vid.pause();
@@ -194,7 +195,7 @@ export function Hero({ t }: HeroProps) {
           >
             <video
               ref={bgVideoRef}
-              src="/videos/hero-memories-bg.mp4?v=full"
+              src="/videos/hero-memories-bg.mp4?v=heritage"
               autoPlay
               muted
               loop
