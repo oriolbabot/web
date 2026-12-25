@@ -15,6 +15,7 @@
     <meta name="author" content="Oriol Babot" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
     <meta name="theme-color" content="#1D130E" />
+    <link rel="canonical" href="https://www.oriolbabot.com/" />
 
     <!-- Favicons -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
@@ -23,13 +24,16 @@
 
     <!-- Open Graph (WhatsApp, LinkedIn, Instagram, Facebook rich previews) -->
     <meta property="og:type" content="profile" />
+    <meta property="og:url" content="https://www.oriolbabot.com/" />
     <meta property="og:site_name" content="Oriol Babot" />
     <meta property="og:title" content="Oriol Babot — Executive Pastry Chef &amp; Chocolatier in Barcelona" />
     <meta
       property="og:description"
       content="Two decades elevating haute patisserie in Barcelona’s most demanding luxury hotels — uniting scientific precision and pure ingredients into fleeting pleasure."
     />
-    <meta property="og:image" content="/images/hero-adult-luxury.jpg" />
+    <meta property="og:image" content="https://www.oriolbabot.com/images/hero-adult-luxury.jpg" />
+    <meta property="og:image:secure_url" content="https://www.oriolbabot.com/images/hero-adult-luxury.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:alt" content="Oriol Babot — Executive Pastry Chef in Barcelona" />
     <meta property="og:locale" content="en_US" />
     <meta property="og:locale:alternate" content="ca_ES" />
@@ -43,7 +47,7 @@
       name="twitter:description"
       content="Executive Pastry Chef &amp; Chocolatier in Barcelona. Hotel Arts, Soho House, Mandarin Oriental, Grand Hyatt Barcelona, OB² Turrons &amp; El Palace Barcelona 2027."
     />
-    <meta name="twitter:image" content="/images/hero-adult-luxury.jpg" />
+    <meta name="twitter:image" content="https://www.oriolbabot.com/images/hero-adult-luxury.jpg" />
 
     <!-- Structured Data (Schema.org Person + WebSite for Google Search & Knowledge Graph) -->
     <script type="application/ld+json">
@@ -52,11 +56,13 @@
         "@graph": [
           {
             "@type": "Person",
+            "@id": "https://www.oriolbabot.com/#person",
             "name": "Oriol Babot",
             "alternateName": ["@uri.pastrychef", "OB²"],
+            "url": "https://www.oriolbabot.com/",
             "jobTitle": "Executive Pastry Chef & Chocolatier",
             "description": "Barcelona-based Executive Pastry Chef and Chocolatier with two decades elevating haute patisserie across Barcelona's most demanding luxury hotels, uniting scientific precision and pure ingredients.",
-            "image": "/images/hero-adult-luxury.jpg",
+            "image": "https://www.oriolbabot.com/images/hero-adult-luxury.jpg",
             "address": {
               "@type": "PostalAddress",
               "addressLocality": "Barcelona",
@@ -94,7 +100,10 @@
           },
           {
             "@type": "WebSite",
+            "@id": "https://www.oriolbabot.com/#website",
+            "url": "https://www.oriolbabot.com/",
             "name": "Oriol Babot — Pastry Chef & Chocolatier",
+            "about": { "@id": "https://www.oriolbabot.com/#person" },
             "inLanguage": ["en", "ca", "es", "fr"],
             "description": "Official portfolio of Oriol Babot, Executive Pastry Chef & Chocolatier in Barcelona."
           }
