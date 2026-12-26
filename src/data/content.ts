@@ -626,7 +626,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'SAVANNAH COLLECTION',
           description:
             'HANDCRAFTED CATALAN EASTER MONA SCULPTED FROM TEMPERED WHITE AND DARK CHOCOLATE SPHERES, VELVET-SPRAYED IN WARM SAFFRON AMBER AND SET ON A PURE DARK CHOCOLATE PLINTH.',
-          image: '/images/creations/mona-tigre.jpg?v=2',
+          image: '/images/creations/mona-tigre.jpg?v=3',
         },
         {
           id: 'mona-lleo',
@@ -665,7 +665,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'SAVANNAH COLLECTION',
           description:
             'EXPRESSIVE DARK MILK CHOCOLATE MONKEY PIECE HOLDING A HAND-SCULPTED YELLOW CHOCOLATE BANANA, COMBINING CLASSIC CATALAN EASTER TRADITION WITH PRECISION CHOCOLATERIE.',
-          image: '/images/creations/mona-mico.jpg?v=2',
+          image: '/images/creations/mona-mico.jpg?v=3',
         },
         {
           id: 'mona-elefant',
@@ -678,7 +678,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'SAVANNAH COLLECTION',
           description:
             'VELVETY COCOA-STONE ELEPHANT SCULPTED FROM HOLLOW TEMPERED CHOCOLATE SPHERES, FINISHED WITH SOFT BLUSH EARS AND DELICATE WHITE CHOCOLATE TUSKS FOR EASTER 2025.',
-          image: '/images/creations/mona-elefant.jpg?v=2',
+          image: '/images/creations/mona-elefant.jpg?v=3',
         },
         {
           id: 'tartaleta-temporada',
@@ -731,7 +731,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'HAUTE PATISSERIE',
           description:
             'MIRROR-GLAZED HAZELNUT PRALINÉ SAVARIN FILLED WITH RUBY RASPBERRY GEL, 24K GOLD-LEAFED FRESH RASPBERRY, AIRY ARTISAN PANETTONE SPONGE AND RASPBERRY SORBET OVER TOASTED CRUMBLE.',
-          image: '/images/creations/praline-frambuesa.jpg',
+          image: '/images/creations/praline-frambuesa.jpg?v=2',
         },
         {
           id: 'texturas-limon',
@@ -1095,7 +1095,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'COL·LECCIÓ SABANA',
           description:
             'MONA DE PASQUA TRADICIONAL ESCULPIDA A MÀ AMB ESFERES DE XOCOLATA TEMPERADA, ACABAT VELLUTAT EN TONS SAFRÀ I DETALLS EN XOCOLATA NEGRA I BLANCA SOBRE BASE DE CACAU PUR.',
-          image: '/images/creations/mona-tigre.jpg?v=2',
+          image: '/images/creations/mona-tigre.jpg?v=3',
         },
         {
           id: 'mona-lleo',
@@ -1134,7 +1134,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'COL·LECCIÓ SABANA',
           description:
             'PEÇA DE PASQUA EN XOCOLATA AMB LLET I CACAU INTENS SOSTENINT UN PLÀTAN DE XOCOLATA ESCULPIT A MÀ, UNINT TRADICIÓ CATALANA I XOCOLATERIA DE PRECISIÓ.',
-          image: '/images/creations/mona-mico.jpg?v=2',
+          image: '/images/creations/mona-mico.jpg?v=3',
         },
         {
           id: 'mona-elefant',
@@ -1147,7 +1147,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'COL·LECCIÓ SABANA',
           description:
             'ELEFANT DE XOCOLATA EN VELLUT GRIS CACAU FORMAT PER ESFERES BUIDES TEMPERADES, ORELLES BICOLOR I ULLALS DE XOCOLATA BLANCA PER A LA PASQUA 2025.',
-          image: '/images/creations/mona-elefant.jpg?v=2',
+          image: '/images/creations/mona-elefant.jpg?v=3',
         },
         {
           id: 'tartaleta-temporada',
@@ -1200,7 +1200,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'ALTA PASTISSERIA',
           description:
             'SAVARIN GLASSEJAT DE PRALINÉ D’AVELLANA AMB COR DE GEL DE GERDS, GERD FRESC AMB PA D’OR DE 24K, PANETTONE ARTESANAL AIREJAT I SORBET DE GERDS SOBRE CRUMBLE TORRAT.',
-          image: '/images/creations/praline-frambuesa.jpg',
+          image: '/images/creations/praline-frambuesa.jpg?v=2',
         },
         {
           id: 'texturas-limon',
@@ -1564,7 +1564,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'COLECCIÓN SABANA',
           description:
             'MONA DE PASCUA TRADICIONAL ESCULPIDA A MANO CON ESFERAS DE CHOCOLATE ATEMPERADO, ACABADO TERCIOPELO EN ÁMBAR AZAFRÁN Y BASE DE CHOCOLATE NEGRO PURO.',
-          image: '/images/creations/mona-tigre.jpg?v=2',
+          image: '/images/creations/mona-tigre.jpg?v=3',
         },
         {
           id: 'mona-lleo',
@@ -1603,7 +1603,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'COLECCIÓN SABANA',
           description:
             'PIEZA DE PASCUA EN CHOCOLATE CON LECHE Y CACAO SOSTENIENDO UN PLÁTANO DE CHOCOLATE ESCULPIDO A MANO, UNIENDO TRADICIÓN CATALANA Y CHOCOLATERÍA DE PRECISIÓN.',
-          image: '/images/creations/mona-mico.jpg?v=2',
+          image: '/images/creations/mona-mico.jpg?v=3',
         },
         {
           id: 'mona-elefant',
@@ -1616,7 +1616,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'COLECCIÓN SABANA',
           description:
             'ELEFANTE DE CHOCOLATE EN TERCIOPELO GRIS CACAO FORMADO POR ESFERAS HUECAS ATEMPERADAS, OREJAS BICOLOR Y COLMILLOS DE CHOCOLATE BLANCO PARA PASCUA 2025.',
-          image: '/images/creations/mona-elefant.jpg?v=2',
+          image: '/images/creations/mona-elefant.jpg?v=3',
         },
         {
           id: 'tartaleta-temporada',
@@ -1669,7 +1669,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'ALTA PASTELERÍA',
           description:
             'SAVARIN GLASEADO DE PRALINÉ DE AVELLANA CON CORAZÓN DE GEL DE FRAMBUESA, FRAMBUESA FRESCA CON ORO DE 24K, PANETTONE ARTESANAL AIREADO Y SORBETE DE FRAMBUESA SOBRE CRUMBLE TOSTADO.',
-          image: '/images/creations/praline-frambuesa.jpg',
+          image: '/images/creations/praline-frambuesa.jpg?v=2',
         },
         {
           id: 'texturas-limon',
@@ -2033,7 +2033,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'COLLECTION SAVANE',
           description:
             'MONA CATALANE FAÇONNÉE À LA MAIN À PARTIR DE SPHÈRES DE CHOCOLAT TEMPÉRÉ, FINITION VELOURS SAFRAN AMBRÉ ET SOCLE EN CHOCOLAT NOIR PUR.',
-          image: '/images/creations/mona-tigre.jpg?v=2',
+          image: '/images/creations/mona-tigre.jpg?v=3',
         },
         {
           id: 'mona-lleo',
@@ -2072,7 +2072,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'COLLECTION SAVANE',
           description:
             'PIÈCE DE PÂQUES EN CHOCOLAT AU LAIT ET CACAO TENANT UNE BANANE EN CHOCOLAT SCULPTÉE À LA MAIN, ALLIANT TRADITION CATALANE ET CHOCOLATERIE DE PRÉCISION.',
-          image: '/images/creations/mona-mico.jpg?v=2',
+          image: '/images/creations/mona-mico.jpg?v=3',
         },
         {
           id: 'mona-elefant',
@@ -2085,7 +2085,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'COLLECTION SAVANE',
           description:
             'ÉLÉPHANT EN VELOURS GRIS CACAO ASSEMBLÉ À PARTIR DE SPHÈRES CREUSES TEMPÉRÉES, OREILLES BICOLORES ET DÉFENSES EN CHOCOLAT BLANC POUR PÂQUES 2025.',
-          image: '/images/creations/mona-elefant.jpg?v=2',
+          image: '/images/creations/mona-elefant.jpg?v=3',
         },
         {
           id: 'tartaleta-temporada',
@@ -2138,7 +2138,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'HAUTE PÂTISSERIE',
           description:
             'SAVARIN GLAÇAGE MIROIR AU PRALINÉ NOISETTE, CŒUR GEL FRAMBOISE, FRAMBOISE FRAÎCHE À LA FEUILLE D’OR 24K, PANETTONE ARTISANAL AÉRIEN ET SORBET FRAMBOISE SUR CRUMBLE DORÉ.',
-          image: '/images/creations/praline-frambuesa.jpg',
+          image: '/images/creations/praline-frambuesa.jpg?v=2',
         },
         {
           id: 'texturas-limon',
