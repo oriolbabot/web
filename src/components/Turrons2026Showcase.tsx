@@ -41,7 +41,7 @@ const TURRONS_COPY: Record<Lang, TurronsCopy> = {
         subtitle: 'AGED RUM · MACERATED RAISINS · DARK CHOCOLATE',
         notes:
           'VELVETY DARK CHOCOLATE GANACHE INFUSED WITH AGED DARK RUM AND PLUMP MACERATED RAISINS, CROWNED WITH A HAND-PIPED IRIDESCENT RIBBON.',
-        image: '/images/turrons-2026/rom-panses-1.jpg?v=2',
+        image: '/images/turrons-2026/rom-panses-1.jpg?v=3',
         accent: '#C4AEE2',
       },
       {
@@ -65,7 +65,7 @@ const TURRONS_COPY: Record<Lang, TurronsCopy> = {
         subtitle: 'HAZELNUT PRALINÉ · FEUILLETINE · GUANAJA 70%',
         notes:
           'ARTISANAL ROASTED HAZELNUT PRALINÉ FOLDED WITH HOMEMADE FEUILLETINE, PUFFED RICE AND GUANAJA 70% GANACHE, TOPPED WITH GILDED CRUNCH CLUSTERS.',
-        image: '/images/turrons-2026/extracruixent-1.jpg?v=2',
+        image: '/images/turrons-2026/extracruixent-1.jpg?v=3',
         accent: '#E6BE73',
       },
       {
@@ -77,7 +77,7 @@ const TURRONS_COPY: Record<Lang, TurronsCopy> = {
         subtitle: 'MILK CHOCOLATE · CANDIED ORANGE · COINTREAU',
         notes:
           'SILKY MILK CHOCOLATE GANACHE PERFUMED WITH COINTREAU AND MEDITERRANEAN CANDIED ORANGE PEEL, ADORNED WITH CHOCOLATE-DIPPED ORANGETTES.',
-        image: '/images/turrons-2026/taronja-cointreau-1.jpg?v=2',
+        image: '/images/turrons-2026/taronja-cointreau-1.jpg?v=3',
         accent: '#E99F45',
       },
       {
@@ -89,7 +89,7 @@ const TURRONS_COPY: Record<Lang, TurronsCopy> = {
         subtitle: 'FRESH LEMON · ROASTED TONKA BEAN · AMARETTO',
         notes:
           'BRIGHT MEDITERRANEAN LEMON AND TOASTED TONKA BEAN LAYERED OVER WARM AMARETTO GANACHE INSIDE A CRISP DARK CHOCOLATE SHELL.',
-        image: '/images/turrons-2026/llimona-tonka-1.jpg?v=2',
+        image: '/images/turrons-2026/llimona-tonka-1.jpg?v=3',
         accent: '#E3C972',
       },
     ],
@@ -110,7 +110,7 @@ const TURRONS_COPY: Record<Lang, TurronsCopy> = {
         subtitle: 'ROM ANYENC · PANSES MACERADES · XOCOLATA NEGRA',
         notes:
           'GANACHE SEDOSA DE XOCOLATA NEGRA INFUSIONADA AMB ROM ANYENC I PANSES MACERADES, CORONADA AMB UNA ONA PERLADA FETA A MÀ.',
-        image: '/images/turrons-2026/rom-panses-1.jpg?v=2',
+        image: '/images/turrons-2026/rom-panses-1.jpg?v=3',
         accent: '#C4AEE2',
       },
       {
@@ -134,7 +134,7 @@ const TURRONS_COPY: Record<Lang, TurronsCopy> = {
         subtitle: 'PRALINÉ D’AVELLANES · FEUILLETINE · GUANAJA 70%',
         notes:
           'PRALINÉ ARTESANAL D’AVELLANES TORRADES AMB FEUILLETINE CASOLÀ, ARRÒS INFLAT I GANACHE GUANAJA 70% VALRHONA, CORONAT AMB ROQUES DAURADES.',
-        image: '/images/turrons-2026/extracruixent-1.jpg?v=2',
+        image: '/images/turrons-2026/extracruixent-1.jpg?v=3',
         accent: '#E6BE73',
       },
       {
@@ -146,7 +146,7 @@ const TURRONS_COPY: Record<Lang, TurronsCopy> = {
         subtitle: 'XOCOLATA AMB LLET · TARONJA CONFITADA · COINTREAU',
         notes:
           'GANACHE CREMOSA DE XOCOLATA AMB LLET PERFUMADA AMB COINTREAU I PELL DE TARONJA CONFITADA, DECORADA AMB ORANGETTES BANYADES EN XOCOLATA.',
-        image: '/images/turrons-2026/taronja-cointreau-1.jpg?v=2',
+        image: '/images/turrons-2026/taronja-cointreau-1.jpg?v=3',
         accent: '#E99F45',
       },
       {
@@ -158,7 +158,7 @@ const TURRONS_COPY: Record<Lang, TurronsCopy> = {
         subtitle: 'LLIMONA FRESCA · FAVA TONKA · AMARETTO',
         notes:
           'FRESCOR CÍTRICA DE LLIMONA I AROMA CÀLIDA DE FAVA TONKA SOBRE UNA GANACHE D’AMARETTO DINS UNA FINA COBERTURA NEGRA AMB ROQUES CRUIXENTS.',
-        image: '/images/turrons-2026/llimona-tonka-1.jpg?v=2',
+        image: '/images/turrons-2026/llimona-tonka-1.jpg?v=3',
         accent: '#E3C972',
       },
     ],
@@ -179,7 +179,7 @@ const TURRONS_COPY: Record<Lang, TurronsCopy> = {
         subtitle: 'RON AÑEJO · PASAS MACERADAS · CHOCOLATE NEGRO',
         notes:
           'GANACHE SEDOSA DE CHOCOLATE NEGRO INFUSIONADA CON RON AÑEJO Y PASAS MACERADAS, CORONADA CON UNA ONDA PERLADA ARTESANAL.',
-        image: '/images/turrons-2026/rom-panses-1.jpg?v=2',
+        image: '/images/turrons-2026/rom-panses-1.jpg?v=3',
         accent: '#C4AEE2',
       },
       {
@@ -203,7 +203,7 @@ const TURRONS_COPY: Record<Lang, TurronsCopy> = {
         subtitle: 'PRALINÉ DE AVELLANAS · FEUILLETINE · GUANAJA 70%',
         notes:
           'PRALINÉ ARTESANAL DE AVELLANAS TOSTADAS CON FEUILLETINE CASERO, ARROZ HINCHADO Y GANACHE GUANAJA 70% VALRHONA, CORONADO CON ROCAS DORADAS.',
-        image: '/images/turrons-2026/extracruixent-1.jpg?v=2',
+        image: '/images/turrons-2026/extracruixent-1.jpg?v=3',
         accent: '#E6BE73',
       },
       {
@@ -215,7 +215,7 @@ const TURRONS_COPY: Record<Lang, TurronsCopy> = {
         subtitle: 'CHOCOLATE CON LECHE · NARANJA CONFITADA · COINTREAU',
         notes:
           'GANACHE CREMOSA DE CHOCOLATE CON LECHE PERFUMADA CON COINTREAU Y PIEL DE NARANJA CONFITADA, DECORADA CON ORANGETTES BAÑADAS EN CHOCOLATE.',
-        image: '/images/turrons-2026/taronja-cointreau-1.jpg?v=2',
+        image: '/images/turrons-2026/taronja-cointreau-1.jpg?v=3',
         accent: '#E99F45',
       },
       {
@@ -227,7 +227,7 @@ const TURRONS_COPY: Record<Lang, TurronsCopy> = {
         subtitle: 'LIMÓN FRESCO · HABA TONKA · AMARETTO',
         notes:
           'FRESCURA CÍTRICA DE LIMÓN Y NOTAS CÁLIDAS DE HABA TONKA SOBRE GANACHE DE AMARETTO BAJO UNA FINA COBERTURA NEGRA CON ROCAS CRUJIENTES.',
-        image: '/images/turrons-2026/llimona-tonka-1.jpg?v=2',
+        image: '/images/turrons-2026/llimona-tonka-1.jpg?v=3',
         accent: '#E3C972',
       },
     ],
@@ -248,7 +248,7 @@ const TURRONS_COPY: Record<Lang, TurronsCopy> = {
         subtitle: 'RHUM AMBRÉ · RAISINS MACÉRÉS · CHOCOLAT NOIR',
         notes:
           'GANACHE VELOUTÉE AU CHOCOLAT NOIR INFUSÉE AU RHUM AMBRÉ ET RAISINS MACÉRÉS, COURONNÉE D’UN RUBAN IRISÉ DRESSÉ À LA MAIN.',
-        image: '/images/turrons-2026/rom-panses-1.jpg?v=2',
+        image: '/images/turrons-2026/rom-panses-1.jpg?v=3',
         accent: '#C4AEE2',
       },
       {
@@ -272,7 +272,7 @@ const TURRONS_COPY: Record<Lang, TurronsCopy> = {
         subtitle: 'PRALINÉ NOISETTE · FEUILLETINE · GUANAJA 70%',
         notes:
           'PRALINÉ ARTISANAL AUX NOISETTES TORRÉFIÉES, FEUILLETINE MAISON, RIZ SOUFFLÉ ET GANACHE GUANAJA 70% VALRHONA, PARÉ D’ÉCLATS DORÉS.',
-        image: '/images/turrons-2026/extracruixent-1.jpg?v=2',
+        image: '/images/turrons-2026/extracruixent-1.jpg?v=3',
         accent: '#E6BE73',
       },
       {
@@ -284,7 +284,7 @@ const TURRONS_COPY: Record<Lang, TurronsCopy> = {
         subtitle: 'CHOCOLAT AU LAIT · ORANGE CONFITE · COINTREAU',
         notes:
           'GANACHE SOYEUSE AU CHOCOLAT AU LAIT PARFUMÉE AU COINTREAU ET ÉCORCES D’ORANGE CONFITES, ORNÉE D’ORANGETTES ENROBÉES DE CHOCOLAT.',
-        image: '/images/turrons-2026/taronja-cointreau-1.jpg?v=2',
+        image: '/images/turrons-2026/taronja-cointreau-1.jpg?v=3',
         accent: '#E99F45',
       },
       {
@@ -296,7 +296,7 @@ const TURRONS_COPY: Record<Lang, TurronsCopy> = {
         subtitle: 'CITRON FRAIS · FÈVE TONKA · AMARETTO',
         notes:
           'ÉCLAT D’AGRUME ET CHALEUR DE LA FÈVE TONKA SUR UNE GANACHE À L’AMARETTO, ENROBÉE D’UNE FINE COQUE NOIRE AUX ÉCLATS CROUSTILLANTS.',
-        image: '/images/turrons-2026/llimona-tonka-1.jpg?v=2',
+        image: '/images/turrons-2026/llimona-tonka-1.jpg?v=3',
         accent: '#E3C972',
       },
     ],
