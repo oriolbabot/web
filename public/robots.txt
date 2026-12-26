@@ -1,5 +1,16 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.oriolbabot.com/sitemap.xml
+# Exclude playful animal sculptures, childhood art & 3D map cutouts from Google Search image snippets
+User-agent: Googlebot-Image
+Allow: /
+Disallow: /images/creations/mona-tigre.jpg
+Disallow: /images/creations/mona-lleo.jpg
+Disallow: /images/creations/mona-elefant.jpg
+Disallow: /images/creations/mona-mico.jpg
+Disallow: /images/creations/mona-zebra.jpg
+Disallow: /images/hero-child-art.jpg
+Disallow: /images/map-hotels/
+Disallow: /images/barcelona-map.jpg
 
+Sitemap: https://www.oriolbabot.com/sitemap.xml

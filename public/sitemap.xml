@@ -1,9 +1,57 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
   <url>
     <loc>https://www.oriolbabot.com/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.oriolbabot.com/images/hero-adult-luxury.jpg</image:loc>
+      <image:title>Oriol Babot — Executive Pastry Chef &amp; Chocolatier in Barcelona</image:title>
+      <image:caption>Portrait of Oriol Babot, Executive Pastry Chef and Chocolatier in Barcelona.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.oriolbabot.com/images/creations/vitrina-autor.jpg</image:loc>
+      <image:title>Oriol Babot — Vitrina d'Autor at Grand Hyatt Barcelona</image:title>
+      <image:caption>Signature haute patisserie showcase by Oriol Babot at Philosofia, Grand Hyatt Barcelona.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.oriolbabot.com/images/turrons-2026/whisky-fumat-1.jpg</image:loc>
+      <image:title>Oriol Babot — OB² Turrons 2026 Whisky Fumat</image:title>
+      <image:caption>Artisanal Valrhona dark chocolate turrón with smoked whisky and OB² copper seal by Oriol Babot.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.oriolbabot.com/images/turrons-2026/extracruixent-1.jpg</image:loc>
+      <image:title>Oriol Babot — OB² Turrons 2026 Extracruixent</image:title>
+      <image:caption>Artisanal hazelnut praliné and Guanaja 70% dark chocolate turrón by Oriol Babot.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.oriolbabot.com/images/turrons-2026/taronja-cointreau-1.jpg</image:loc>
+      <image:title>Oriol Babot — OB² Turrons 2026 Taronja amb Cointreau</image:title>
+      <image:caption>Artisanal candied orange and Cointreau chocolate turrón by Oriol Babot.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.oriolbabot.com/images/turrons-2026/rom-panses-1.jpg</image:loc>
+      <image:title>Oriol Babot — OB² Turrons 2026 Rom i Panses</image:title>
+      <image:caption>Artisanal aged rum and raisins dark chocolate turrón by Oriol Babot.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.oriolbabot.com/images/turrons-2026/llimona-tonka-1.jpg</image:loc>
+      <image:title>Oriol Babot — OB² Turrons 2026 Llimona, Fava Tonka i Amaretto</image:title>
+      <image:caption>Artisanal lemon, tonka bean and amaretto dark chocolate turrón by Oriol Babot.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.oriolbabot.com/images/creations/5-kilates.jpg</image:loc>
+      <image:title>Oriol Babot — 5 Kilates Haute Patisserie</image:title>
+      <image:caption>Haute patisserie creation by Executive Pastry Chef Oriol Babot.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.oriolbabot.com/images/creations/chocolate-sculpture.jpg</image:loc>
+      <image:title>Oriol Babot — Artisanal Chocolate Sculpture</image:title>
+      <image:caption>Handcrafted chocolate sculpture by Chocolatier Oriol Babot in Barcelona.</image:caption>
+    </image:image>
   </url>
 </urlset>
