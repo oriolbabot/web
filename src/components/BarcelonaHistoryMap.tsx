@@ -1070,7 +1070,7 @@ export function BarcelonaHistoryMap({ lang, eyebrow, items }: BarcelonaHistoryMa
           activeHotel ? 'hidden' : 'block'
         }`}
       >
-        <div className="grid grid-cols-2 gap-2 sm:grid-cols-5 md:gap-3">
+        <div className="grid grid-cols-2 gap-2 sm:grid-cols-4 md:gap-3">
           {hotelData.map((item, idx) => {
             const isSelected = selectedIdx === idx;
             const shortName = item.place.replace(' Barcelona', '');

@@ -431,20 +431,6 @@ export const CONTENT: Record<Lang, TranslationContent> = {
       historyEyebrow: 'HISTORY',
       history: [
         {
-          id: 'el-palace',
-          period: 'COMING SOON · 2027',
-          role: 'New Chapter · Coming Soon',
-          place: 'El Palace Barcelona',
-          district: 'Eixample · Gran Via 668',
-          coordsLabel: '41°23\'30"N · 2°10\'21"E',
-          lat: 41.39175,
-          lon: 2.17265,
-          location: 'Barcelona',
-          summary:
-            'Coming soon — 2027. A new haute patisserie chapter at El Palace Barcelona, founded in 1919 as the city’s first five-star grand hotel under the legacy of César Ritz.',
-          image: '/images/workplaces/el-palace.jpg',
-        },
-        {
           id: 'grand-hyatt',
           period: '2019 — 2026',
           role: 'Head Pastry Chef',
@@ -913,20 +899,6 @@ export const CONTENT: Record<Lang, TranslationContent> = {
       ],
       historyEyebrow: 'TRAJECTÒRIA',
       history: [
-        {
-          id: 'el-palace',
-          period: 'COMING SOON · 2027',
-          role: 'Nova Etapa · Properament',
-          place: 'El Palace Barcelona',
-          district: 'Eixample · Gran Via 668',
-          coordsLabel: '41°23\'30"N · 2°10\'21"E',
-          lat: 41.39175,
-          lon: 2.17265,
-          location: 'Barcelona',
-          summary:
-            'Coming soon — 2027. Una nova etapa d’alta pastisseria a El Palace Barcelona, inaugurat el 1919 com a Ritz Barcelona i primer hotel de cinc estrelles de la ciutat sota el llegat de César Ritz.',
-          image: '/images/workplaces/el-palace.jpg',
-        },
         {
           id: 'grand-hyatt',
           period: '2019 — 2026',
@@ -1397,20 +1369,6 @@ export const CONTENT: Record<Lang, TranslationContent> = {
       historyEyebrow: 'TRAYECTORIA',
       history: [
         {
-          id: 'el-palace',
-          period: 'COMING SOON · 2027',
-          role: 'Nueva Etapa · Próximamente',
-          place: 'El Palace Barcelona',
-          district: 'Eixample · Gran Via 668',
-          coordsLabel: '41°23\'30"N · 2°10\'21"E',
-          lat: 41.39175,
-          lon: 2.17265,
-          location: 'Barcelona',
-          summary:
-            'Coming soon — 2027. Una nueva etapa de alta pastelería en El Palace Barcelona, inaugurado en 1919 como Ritz Barcelona y primer hotel de cinco estrellas de la ciudad bajo el legado de César Ritz.',
-          image: '/images/workplaces/el-palace.jpg',
-        },
-        {
           id: 'grand-hyatt',
           period: '2019 — 2026',
           role: 'Chef Pastelero',
@@ -1879,20 +1837,6 @@ export const CONTENT: Record<Lang, TranslationContent> = {
       ],
       historyEyebrow: 'PARCOURS',
       history: [
-        {
-          id: 'el-palace',
-          period: 'COMING SOON · 2027',
-          role: 'Nouveau Chapitre · Bientôt',
-          place: 'El Palace Barcelona',
-          district: 'Eixample · Gran Via 668',
-          coordsLabel: '41°23\'30"N · 2°10\'21"E',
-          lat: 41.39175,
-          lon: 2.17265,
-          location: 'Barcelone',
-          summary:
-            'Coming soon — 2027. Un nouveau chapitre de haute pâtisserie à El Palace Barcelona, inauguré en 1919 comme Ritz Barcelona et premier hôtel cinq étoiles de la ville sous l’héritage de César Ritz.',
-          image: '/images/workplaces/el-palace.jpg',
-        },
         {
           id: 'grand-hyatt',
           period: '2019 — 2026',
