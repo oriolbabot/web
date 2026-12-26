@@ -652,7 +652,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'SAVANNAH COLLECTION',
           description:
             'PLAYFUL GRAPHIC MONA CRAFTED IN IVORY WHITE CHOCOLATE AND INTENSE DARK COCOA STRIPES, WITH HAND-MOLDED MANE, BLUSH MUZZLE AND TEMPERED DARK CHOCOLATE BASE.',
-          image: '/images/creations/mona-zebra.jpg?v=2',
+          image: '/images/creations/mona-zebra.jpg?v=3',
         },
         {
           id: 'mona-mico',
@@ -691,7 +691,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'HAUTE PATISSERIE',
           description:
             'CRISP PÂTE SUCRÉE TARTLET FILLED WITH SILKY VANILLA CREAM, TRANSLUCENT FRUIT GEL CUBES, GLAZED SEASONAL PEACH WEDGES AND FRESH RED-VEINED SORREL.',
-          image: '/images/creations/tartaleta-temporada.jpg',
+          image: '/images/creations/tartaleta-temporada.jpg?v=2',
         },
         {
           id: 'mojito-2',
@@ -757,7 +757,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'HAUTE PATISSERIE',
           description:
             'INTENSE DARK CHOCOLATE FINANCIER, VELVETY GANACHE WAVES, AERATED COCOA SPONGE, AMBER GELÉE CUBES, 24K GOLD-DUSTED CHOCOLATE CURL AND DARK COCOA SORBET OVER BLACK CRUMBLE.',
-          image: '/images/creations/xocolate.jpg',
+          image: '/images/creations/xocolate.jpg?v=2',
         },
         {
           id: 'fresa',
@@ -770,7 +770,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'HAUTE PATISSERIE',
           description:
             'CARAMELIZED INVERTED PUFF PASTRY CROWNED WITH VANILLA CHANTILLY, GLAZED FRESH STRAWBERRIES, CANDIED CITRUS, FENNEL FRONDS, BERRY GEL AND STRAWBERRY SORBET OVER CRUMBLE.',
-          image: '/images/creations/fresa.jpg',
+          image: '/images/creations/fresa.jpg?v=2',
         },
         {
           id: 'manzana',
@@ -783,7 +783,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'HAUTE PATISSERIE',
           description:
             'CARAMELIZED ROASTED APPLE TATIN FILLED WITH MADAGASCAR VANILLA CREAM, PECAN, TOASTED HAZELNUT, FLAXSEED PASTRY BATON AND VANILLA BEAN ICE CREAM OVER AMBER CARAMEL.',
-          image: '/images/creations/manzana.jpg',
+          image: '/images/creations/manzana.jpg?v=2',
         },
         {
           id: 'pudding-cafe',
@@ -809,7 +809,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'HAUTE PATISSERIE',
           description:
             'CRISP PÂTE SUCRÉE TARTLET FILLED WITH SILKY PASSIONFRUIT CHEESECAKE, CROWNED WITH A HAND-LAYERED FRESH MANGO ROSE, BLUEBERRIES, LIME ZEST AND RED-VEINED SORREL.',
-          image: '/images/creations/tartaleta-mango.jpg',
+          image: '/images/creations/tartaleta-mango.jpg?v=2',
         },
         {
           id: 'turrons-2022',
@@ -835,7 +835,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'CHRISTMAS EDITION',
           description:
             'SIX SIGNATURE CHOCOLATE TURRONS — PASSIONFRUIT · PISTACHIO · BAILEYS COFFEE · EXTRA-CRUNCHY GIANDUJA · HONEY & LEMON · RICE PUDDING.',
-          image: '/images/creations/turrons-2021.jpg',
+          image: '/images/creations/turrons-2021.jpg?v=2',
         },
         {
           id: 'memories-film',
@@ -1121,7 +1121,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'COL·LECCIÓ SABANA',
           description:
             'MONA GRÀFICA DE XOCOLATA BLANCA IVORI I RATLLES DE CACAU NEGRE, AMB CRINERA MODELADA A MÀ, MORRO ROSAT I BASE DE XOCOLATA NEGRA TEMPERADA.',
-          image: '/images/creations/mona-zebra.jpg?v=2',
+          image: '/images/creations/mona-zebra.jpg?v=3',
         },
         {
           id: 'mona-mico',
@@ -1160,7 +1160,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'ALTA PASTISSERIA',
           description:
             'TARTALETA CRUIXENT DE PÂTE SUCRÉE AMB CREMA SEDOSA DE VAINILLA, DAUS DE GEL DE FRUITA, GRILLS DE PRÉSSEC GLASSEJAT I AGRELLETA VERMELLA.',
-          image: '/images/creations/tartaleta-temporada.jpg',
+          image: '/images/creations/tartaleta-temporada.jpg?v=2',
         },
         {
           id: 'mojito-2',
@@ -1226,7 +1226,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'ALTA PASTISSERIA',
           description:
             'LINGOT DE XOCOLATA NEGRA, ONES DE GANACHE VELLUTADA, PA DE PESSIC DE CACAU AIREJAT, DAUS DE GELÉE AMBRE, RÍNXOL AMB PA D’OR DE 24K I SORBET DE CACAU SOBRE CRUMBLE NEGRE.',
-          image: '/images/creations/xocolate.jpg',
+          image: '/images/creations/xocolate.jpg?v=2',
         },
         {
           id: 'fresa',
@@ -1239,7 +1239,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'ALTA PASTISSERIA',
           description:
             'PASTA DE FULL CARAMEL·LITZADA AMB XANTILLÍ DE VAINILLA, MADUIXES FRESQUES GLASSEJADES, CÍTRIC CONFITAT, FONOLL, GEL DE FRUITS VERMELLS I SORBET DE MADUIXA SOBRE CRUMBLE.',
-          image: '/images/creations/fresa.jpg',
+          image: '/images/creations/fresa.jpg?v=2',
         },
         {
           id: 'manzana',
@@ -1252,7 +1252,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'ALTA PASTISSERIA',
           description:
             'POMA TATIN CARAMEL·LITZADA AMB CREMA DE VAINILLA DE MADAGASCAR, NOU PACANA, AVELLANA TORRADA, BASTONET DE LLAVORS DE LLI I GELAT DE VAINILLA SOBRE CARAMEL AMBRE.',
-          image: '/images/creations/manzana.jpg',
+          image: '/images/creations/manzana.jpg?v=2',
         },
         {
           id: 'pudding-cafe',
@@ -1278,7 +1278,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'ALTA PASTISSERIA',
           description:
             'TARTALETA DE PÂTE SUCRÉE FARCIDA DE CHEESECAKE SEDÓS DE MARACUJÀ, CORONADA AMB UNA ROSA DE MANGO FRESC LAMINAT A MÀ, NABIUS, RATLLADURA DE LLIMA I AGRELLETA.',
-          image: '/images/creations/tartaleta-mango.jpg',
+          image: '/images/creations/tartaleta-mango.jpg?v=2',
         },
         {
           id: 'turrons-2022',
@@ -1304,7 +1304,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'EDICIÓ NADAL',
           description:
             'SIS TORRONS DE XOCOLATA D’AUTOR — PASSIÓ · FESTUCS · CAFÈ BAILEYS · GIANDUJA EXTRA CRUIXENT · MEL I LLIMONA · ARRÒS AMB LLET.',
-          image: '/images/creations/turrons-2021.jpg',
+          image: '/images/creations/turrons-2021.jpg?v=2',
         },
         {
           id: 'memories-film',
@@ -1590,7 +1590,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'COLECCIÓN SABANA',
           description:
             'MONA GRÁFICA ELABORADA EN CHOCOLATE BLANCO MARFIL Y RAYAS DE CACAO NEGRO, CON CRIN MODELADA A MANO Y BASE DE CHOCOLATE NEGRO ATEMPERADO.',
-          image: '/images/creations/mona-zebra.jpg?v=2',
+          image: '/images/creations/mona-zebra.jpg?v=3',
         },
         {
           id: 'mona-mico',
@@ -1629,7 +1629,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'ALTA PASTELERÍA',
           description:
             'TARTALETA CRUJIENTE DE PÂTE SUCRÉE CON CREMA SEDOSA DE VAINILLA, DADOS DE GEL DE FRUTA, GAJOS DE MELOCOTÓN GLASEADO Y ACEDERA ROJA.',
-          image: '/images/creations/tartaleta-temporada.jpg',
+          image: '/images/creations/tartaleta-temporada.jpg?v=2',
         },
         {
           id: 'mojito-2',
@@ -1695,7 +1695,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'ALTA PASTELERÍA',
           description:
             'LINGOTE DE CHOCOLATE NEGRO, ONDAS DE GANACHE ATERCIOPELADA, BIZCOCHO AIREADO DE CACAO, DADOS DE GELÉE ÁMBAR, RIZO CON ORO DE 24K Y SORBETE DE CACAO SOBRE CRUMBLE NEGRO.',
-          image: '/images/creations/xocolate.jpg',
+          image: '/images/creations/xocolate.jpg?v=2',
         },
         {
           id: 'fresa',
@@ -1708,7 +1708,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'ALTA PASTELERÍA',
           description:
             'HOJALDRE CARAMELIZADO CON CHANTILLY DE VAINILLA, FRESAS FRESCAS GLASEADAS, CÍTRICO CONFITADO, HINOJO, GEL DE FRUTOS ROJOS Y SORBETE DE FRESA SOBRE CRUMBLE.',
-          image: '/images/creations/fresa.jpg',
+          image: '/images/creations/fresa.jpg?v=2',
         },
         {
           id: 'manzana',
@@ -1721,7 +1721,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'ALTA PASTELERÍA',
           description:
             'MANZANA TATIN CARAMELIZADA CON CREMA DE VAINILLA DE MADAGASCAR, NUEZ PECANA, AVELLANA TOSTADA, BASTÓN DE SEMILLAS DE LINO Y HELADO DE VAINILLA SOBRE CARAMELO ÁMBAR.',
-          image: '/images/creations/manzana.jpg',
+          image: '/images/creations/manzana.jpg?v=2',
         },
         {
           id: 'pudding-cafe',
@@ -1747,7 +1747,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'ALTA PASTELERÍA',
           description:
             'TARTALETA DE PÂTE SUCRÉE RELLENA DE CHEESECAKE SEDOSO DE MARACUYÁ, CORONADA CON UNA ROSA DE MANGO FRESCO LAMINADO A MANO, ARÁNDANOS, RALLADURA DE LIMA Y ACEDERA.',
-          image: '/images/creations/tartaleta-mango.jpg',
+          image: '/images/creations/tartaleta-mango.jpg?v=2',
         },
         {
           id: 'turrons-2022',
@@ -1773,7 +1773,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'EDICIÓN NAVIDAD',
           description:
             'SEIS TURRONES DE CHOCOLATE DE AUTOR — PASIÓN · PISTACHO · CAFÉ BAILEYS · GIANDUJA EXTRA CRUJIENTE · MIEL Y LIMÓN · ARROZ CON LECHE.',
-          image: '/images/creations/turrons-2021.jpg',
+          image: '/images/creations/turrons-2021.jpg?v=2',
         },
         {
           id: 'memories-film',
@@ -2059,7 +2059,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'COLLECTION SAVANE',
           description:
             'MONA GRAPHIQUE EN CHOCOLAT BLANC IVOIRE ET RAYURES DE CACAO NOIR, CRINIÈRE FAÇONNÉE À LA MAIN ET SOCLE EN CHOCOLAT NOIR TEMPÉRÉ.',
-          image: '/images/creations/mona-zebra.jpg?v=2',
+          image: '/images/creations/mona-zebra.jpg?v=3',
         },
         {
           id: 'mona-mico',
@@ -2098,7 +2098,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'HAUTE PÂTISSERIE',
           description:
             'TARTELETTE CROUSTILLANTE EN PÂTE SUCRÉE, CRÈME ONCTUEUSE À LA VANILLE, CUBES DE GEL DE FRUIT, QUARTIERS DE PÊCHE GLACÉS ET OSEILLE SANGUINE.',
-          image: '/images/creations/tartaleta-temporada.jpg',
+          image: '/images/creations/tartaleta-temporada.jpg?v=2',
         },
         {
           id: 'mojito-2',
@@ -2164,7 +2164,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'HAUTE PÂTISSERIE',
           description:
             'LINGOT AU CHOCOLAT NOIR, VAGUES DE GANACHE VELOUTÉE, BISCUIT AÉRÉ AU CACAO, CUBES DE GELÉE AMBRÉE, COPEAU À LA FEUILLE D’OR 24K ET SORBET CACAO SUR CRUMBLE NOIR.',
-          image: '/images/creations/xocolate.jpg',
+          image: '/images/creations/xocolate.jpg?v=2',
         },
         {
           id: 'fresa',
@@ -2177,7 +2177,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'HAUTE PÂTISSERIE',
           description:
             'FEUILLETAGE CARAMÉLISÉ, CHANTILLY VANILLE, FRAISES FRAÎCHES GLACÉES, AGRUMES CONFITS, FENOUIL, GEL FRUITS ROUGES ET SORBET FRAISE SUR CRUMBLE.',
-          image: '/images/creations/fresa.jpg',
+          image: '/images/creations/fresa.jpg?v=2',
         },
         {
           id: 'manzana',
@@ -2190,7 +2190,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'HAUTE PÂTISSERIE',
           description:
             'POMME TATIN CARAMÉLISÉE, CRÈME À LA VANILLE DE MADAGASCAR, NOIX DE PÉCAN, NOISETTE TORRÉFIÉE, BÂTONNET AUX GRAINES DE LIN ET GLACE VANILLE SUR CARAMEL AMBRÉ.',
-          image: '/images/creations/manzana.jpg',
+          image: '/images/creations/manzana.jpg?v=2',
         },
         {
           id: 'pudding-cafe',
@@ -2216,7 +2216,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'HAUTE PÂTISSERIE',
           description:
             'TARTELETTE EN PÂTE SUCRÉE GARNIE D’UN CHEESECAKE ONCTUEUX AU FRUIT DE LA PASSION, COURONNÉE D’UNE ROSE DE MANGUE FRAÎCHE, MYRTILLES, ZESTE DE CITRON VERT ET OSEILLE SANGUINE.',
-          image: '/images/creations/tartaleta-mango.jpg',
+          image: '/images/creations/tartaleta-mango.jpg?v=2',
         },
         {
           id: 'turrons-2022',
@@ -2242,7 +2242,7 @@ export const CONTENT: Record<Lang, TranslationContent> = {
           venue: 'ÉDITION NOËL',
           description:
             'SIX TOURONS AU CHOCOLAT SIGNATURE — PASSION · PISTACHE · CAFÉ BAILEYS · GIANDUJA EXTRA CROUSTILLANT · MIEL & CITRON · RIZ AU LAIT.',
-          image: '/images/creations/turrons-2021.jpg',
+          image: '/images/creations/turrons-2021.jpg?v=2',
         },
         {
           id: 'memories-film',
